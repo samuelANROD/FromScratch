@@ -1,0 +1,38 @@
+# Object files
+*.o
+*.obj
+
+# Compiled binaries
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Build directories
+build/
+dist/
+
+# Debugging files
+*.core
+core
+core.*
+
+# Debugger files
+.gdb_history
+.lldb_history
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Editor and IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
