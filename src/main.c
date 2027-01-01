@@ -19,6 +19,10 @@ int main(int argc, char **argv) {
 		return cmd_pwd(argc - 1, argv + 1);
 	}
 
+	if (strcmp(argv[1], "touch") == 0) {
+		return cmd_touch(argc - 1, argv +1);
+	}
+
 	fprintf(stderr, "command %s not found\n", argv[1]);
 
 	return 1;

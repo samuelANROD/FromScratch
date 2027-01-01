@@ -4,7 +4,7 @@
 int cmd_touch(int argc, char **argv) {
 	// if the file doesn't have a name
 	
-	if (argv[1] == NULL) {
+	if (argc < 2) {
 		fprintf(stderr, "touch: no file name\n");
 		return 1;
 	}
